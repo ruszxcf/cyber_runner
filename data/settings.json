@@ -1,0 +1,14 @@
+{
+    "gravity": 0.8,
+    "jump_force": -15,
+    "base_speed": 5,
+    "max_speed": 20,
+    "speed_increment": 0.002,
+    "ground_y": 400,
+    "player_x": 80,
+    "window_width": 900,
+    "window_height": 500,
+    "fps": 60,
+    "city": "Astana",
+    "weather_api_key": "demo"
+}
